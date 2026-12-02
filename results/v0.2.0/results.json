@@ -1,0 +1,716 @@
+{
+ "study": "dengue-2026-forecast-check",
+ "prereg": "PREREGISTRATION.md (2026-11-29)",
+ "controls": {
+  "C1_municipality_coverage_ok": true,
+  "coverage_by_state": {
+   "RO": 1.0,
+   "AC": 1.0,
+   "AM": 1.0,
+   "RR": 1.0,
+   "PA": 1.0,
+   "AP": 1.0,
+   "TO": 1.0,
+   "MA": 1.0,
+   "PI": 1.0,
+   "CE": 1.0,
+   "RN": 1.0,
+   "PB": 1.0,
+   "PE": 1.0,
+   "AL": 1.0,
+   "SE": 1.0,
+   "BA": 1.0,
+   "MG": 1.0,
+   "ES": 1.0,
+   "RJ": 1.0,
+   "SP": 1.0,
+   "PR": 1.0,
+   "SC": 1.0,
+   "RS": 1.0,
+   "MS": 1.0,
+   "MT": 0.9929577464788732,
+   "GO": 1.0,
+   "DF": 1.0
+  },
+  "failed_geocodes": [
+   "5101837"
+  ],
+  "n_failed": 1,
+  "C2_national_2024_casprov": 6859078.0,
+  "national_2024_casos_notified": 10545135.0,
+  "C2_ok": true,
+  "C3_target_weeks_matched": true
+ },
+ "grades": {
+  "H1": "BEATS_CLIMATOLOGY",
+  "H2": "BEATS_LAST_SEASON",
+  "H3": "CALIBRATED",
+  "H5": "PEAK_TIMING_MISSED",
+  "H4": "OVERCONFIDENT",
+  "H6": "WEAK_POSITIVE"
+ },
+ "notes": [],
+ "n_target_weeks": 53,
+ "primary_target": "casprov (probable cases), summed over municipalities",
+ "primary": {
+  "per_state": {
+   "AC": {
+    "n_weeks": 52,
+    "wis_ensemble": 44.953618894886716,
+    "wis_climatology": 52.76500534188035,
+    "wis_last_season": 166.07692307692307,
+    "cov50": 0.46153846153846156,
+    "cov90": 0.9615384615384616,
+    "peak_week_forecast": 15,
+    "peak_week_observed": 17,
+    "observed_total": 2583.0,
+    "forecast_median_total": 7100.6701354981
+   },
+   "AL": {
+    "n_weeks": 52,
+    "wis_ensemble": 49.80966046092278,
+    "wis_climatology": 43.26454594017094,
+    "wis_last_season": 51.13461538461539,
+    "cov50": 0.75,
+    "cov90": 1.0,
+    "peak_week_forecast": 32,
+    "peak_week_observed": 39,
+    "observed_total": 9395.0,
+    "forecast_median_total": 9881.0621981497
+   },
+   "AM": {
+    "n_weeks": 52,
+    "wis_ensemble": 34.96110050341141,
+    "wis_climatology": 32.47116452991453,
+    "wis_last_season": 71.48076923076923,
+    "cov50": 0.28846153846153844,
+    "cov90": 0.7115384615384616,
+    "peak_week_forecast": 18,
+    "peak_week_observed": 0,
+    "observed_total": 2310.0,
+    "forecast_median_total": 6098.8537717149
+   },
+   "AP": {
+    "n_weeks": 52,
+    "wis_ensemble": 9.890934944663739,
+    "wis_climatology": 8.245576923076923,
+    "wis_last_season": 42.01923076923077,
+    "cov50": 0.7692307692307693,
+    "cov90": 1.0,
+    "peak_week_forecast": 21,
+    "peak_week_observed": 34,
+    "observed_total": 733.0,
+    "forecast_median_total": 1411.4890122006
+   },
+   "BA": {
+    "n_weeks": 52,
+    "wis_ensemble": 176.57381859169612,
+    "wis_climatology": 309.0758226495727,
+    "wis_last_season": 262.84615384615387,
+    "cov50": 0.3269230769230769,
+    "cov90": 0.8461538461538461,
+    "peak_week_forecast": 26,
+    "peak_week_observed": 31,
+    "observed_total": 30140.0,
+    "forecast_median_total": 44103.5140291992
+   },
+   "CE": {
+    "n_weeks": 52,
+    "wis_ensemble": 109.1216291096617,
+    "wis_climatology": 109.4874465811966,
+    "wis_last_season": 279.0769230769231,
+    "cov50": 0.4807692307692308,
+    "cov90": 0.8846153846153846,
+    "peak_week_forecast": 29,
+    "peak_week_observed": 39,
+    "observed_total": 20110.0,
+    "forecast_median_total": 12963.9989273897
+   },
+   "DF": {
+    "n_weeks": 52,
+    "wis_ensemble": 145.91225868298162,
+    "wis_climatology": 393.86723290598286,
+    "wis_last_season": 149.1346153846154,
+    "cov50": 0.38461538461538464,
+    "cov90": 0.8653846153846154,
+    "peak_week_forecast": 28,
+    "peak_week_observed": 21,
+    "observed_total": 6152.0,
+    "forecast_median_total": 16119.878043826
+   },
+   "GO": {
+    "n_weeks": 52,
+    "wis_ensemble": 393.8375880303074,
+    "wis_climatology": 424.38917735042736,
+    "wis_last_season": 633.5576923076923,
+    "cov50": 0.6923076923076923,
+    "cov90": 0.9230769230769231,
+    "peak_week_forecast": 25,
+    "peak_week_observed": 28,
+    "observed_total": 139634.0,
+    "forecast_median_total": 99548.8456786098
+   },
+   "MA": {
+    "n_weeks": 52,
+    "wis_ensemble": 82.96053087879818,
+    "wis_climatology": 121.81857905982906,
+    "wis_last_season": 186.26923076923077,
+    "cov50": 0.09615384615384616,
+    "cov90": 0.6153846153846154,
+    "peak_week_forecast": 26,
+    "peak_week_observed": 23,
+    "observed_total": 14822.0,
+    "forecast_median_total": 5194.596501789
+   },
+   "MG": {
+    "n_weeks": 52,
+    "wis_ensemble": 1582.9940217607805,
+    "wis_climatology": 1537.368936965812,
+    "wis_last_season": 1892.9615384615386,
+    "cov50": 0.4423076923076923,
+    "cov90": 0.6346153846153846,
+    "peak_week_forecast": 26,
+    "peak_week_observed": 26,
+    "observed_total": 79769.0,
+    "forecast_median_total": 191383.3372878828
+   },
+   "MS": {
+    "n_weeks": 52,
+    "wis_ensemble": 153.4842630593953,
+    "wis_climatology": 238.62750534188035,
+    "wis_last_season": 181.1153846153846,
+    "cov50": 0.21153846153846154,
+    "cov90": 0.6730769230769231,
+    "peak_week_forecast": 24,
+    "peak_week_observed": 27,
+    "observed_total": 4545.0,
+    "forecast_median_total": 19935.1545149245
+   },
+   "MT": {
+    "n_weeks": 52,
+    "wis_ensemble": 89.47072051765758,
+    "wis_climatology": 121.90358974358975,
+    "wis_last_season": 450.5,
+    "cov50": 0.38461538461538464,
+    "cov90": 0.9230769230769231,
+    "peak_week_forecast": 22,
+    "peak_week_observed": 23,
+    "observed_total": 15306.0,
+    "forecast_median_total": 24329.6722869876
+   },
+   "PA": {
+    "n_weeks": 52,
+    "wis_ensemble": 37.62777691715834,
+    "wis_climatology": 53.01228098290598,
+    "wis_last_season": 123.26923076923077,
+    "cov50": 0.5192307692307693,
+    "cov90": 0.9615384615384616,
+    "peak_week_forecast": 23,
+    "peak_week_observed": 23,
+    "observed_total": 12796.0,
+    "forecast_median_total": 9340.7034670269
+   },
+   "PB": {
+    "n_weeks": 52,
+    "wis_ensemble": 48.13015616584728,
+    "wis_climatology": 41.42702991452992,
+    "wis_last_season": 77.84615384615384,
+    "cov50": 0.4230769230769231,
+    "cov90": 0.9807692307692307,
+    "peak_week_forecast": 31,
+    "peak_week_observed": 37,
+    "observed_total": 9104.0,
+    "forecast_median_total": 9778.699870733
+   },
+   "PE": {
+    "n_weeks": 52,
+    "wis_ensemble": 107.62159552223225,
+    "wis_climatology": 69.28852564102564,
+    "wis_last_season": 168.05769230769232,
+    "cov50": 0.40384615384615385,
+    "cov90": 1.0,
+    "peak_week_forecast": 32,
+    "peak_week_observed": 35,
+    "observed_total": 28701.0,
+    "forecast_median_total": 19733.5
+   },
+   "PI": {
+    "n_weeks": 52,
+    "wis_ensemble": 132.63840504443203,
+    "wis_climatology": 141.55514423076923,
+    "wis_last_season": 217.46153846153845,
+    "cov50": 0.11538461538461539,
+    "cov90": 0.6346153846153846,
+    "peak_week_forecast": 29,
+    "peak_week_observed": 34,
+    "observed_total": 20394.0,
+    "forecast_median_total": 7186.4427853871
+   },
+   "PR": {
+    "n_weeks": 52,
+    "wis_ensemble": 697.3923468582756,
+    "wis_climatology": 1308.7068536324784,
+    "wis_last_season": 1952.1153846153845,
+    "cov50": 0.25,
+    "cov90": 0.7115384615384616,
+    "peak_week_forecast": 26,
+    "peak_week_observed": 26,
+    "observed_total": 17163.0,
+    "forecast_median_total": 75699.9214111298
+   },
+   "RJ": {
+    "n_weeks": 52,
+    "wis_ensemble": 208.37777965677827,
+    "wis_climatology": 216.2554326923077,
+    "wis_last_season": 480.78846153846155,
+    "cov50": 0.4230769230769231,
+    "cov90": 1.0,
+    "peak_week_forecast": 27,
+    "peak_week_observed": 23,
+    "observed_total": 9538.0,
+    "forecast_median_total": 27193.1426365603
+   },
+   "RN": {
+    "n_weeks": 52,
+    "wis_ensemble": 65.50897137956203,
+    "wis_climatology": 54.83241452991453,
+    "wis_last_season": 50.0,
+    "cov50": 0.6346153846153846,
+    "cov90": 1.0,
+    "peak_week_forecast": 30,
+    "peak_week_observed": 35,
+    "observed_total": 9574.0,
+    "forecast_median_total": 13170.7684557827
+   },
+   "RO": {
+    "n_weeks": 52,
+    "wis_ensemble": 24.602198235927478,
+    "wis_climatology": 22.80978098290598,
+    "wis_last_season": 26.48076923076923,
+    "cov50": 0.5961538461538461,
+    "cov90": 0.9807692307692307,
+    "peak_week_forecast": 21,
+    "peak_week_observed": 51,
+    "observed_total": 2144.0,
+    "forecast_median_total": 4076.0
+   },
+   "RR": {
+    "n_weeks": 52,
+    "wis_ensemble": 4.827463890380812,
+    "wis_climatology": 6.669594017094018,
+    "wis_last_season": 10.115384615384615,
+    "cov50": 0.6153846153846154,
+    "cov90": 0.9807692307692307,
+    "peak_week_forecast": 34,
+    "peak_week_observed": 43,
+    "observed_total": 881.0,
+    "forecast_median_total": 375.2558856554
+   },
+   "RS": {
+    "n_weeks": 52,
+    "wis_ensemble": 548.9715865285882,
+    "wis_climatology": 305.1844818376068,
+    "wis_last_season": 1611.0,
+    "cov50": 0.19230769230769232,
+    "cov90": 0.5576923076923077,
+    "peak_week_forecast": 27,
+    "peak_week_observed": 28,
+    "observed_total": 8274.0,
+    "forecast_median_total": 48748.6519390143
+   },
+   "SC": {
+    "n_weeks": 52,
+    "wis_ensemble": 477.1543896396128,
+    "wis_climatology": 448.63636752136756,
+    "wis_last_season": 485.2307692307692,
+    "cov50": 0.4230769230769231,
+    "cov90": 0.6346153846153846,
+    "peak_week_forecast": 28,
+    "peak_week_observed": 28,
+    "observed_total": 5589.0,
+    "forecast_median_total": 42528.3429507349
+   },
+   "SE": {
+    "n_weeks": 52,
+    "wis_ensemble": 9.452402190714839,
+    "wis_climatology": 10.64088141025641,
+    "wis_last_season": 9.865384615384615,
+    "cov50": 0.6346153846153846,
+    "cov90": 0.9807692307692307,
+    "peak_week_forecast": 32,
+    "peak_week_observed": 52,
+    "observed_total": 1345.0,
+    "forecast_median_total": 2031.9506667796
+   },
+   "SP": {
+    "n_weeks": 52,
+    "wis_ensemble": 4704.733454248753,
+    "wis_climatology": 3880.6252938034186,
+    "wis_last_season": 17130.94230769231,
+    "cov50": 0.17307692307692307,
+    "cov90": 0.4423076923076923,
+    "peak_week_forecast": 26,
+    "peak_week_observed": 26,
+    "observed_total": 96885.0,
+    "forecast_median_total": 396388.58705751953
+   },
+   "TO": {
+    "n_weeks": 52,
+    "wis_ensemble": 78.78061296968329,
+    "wis_climatology": 90.92579594017094,
+    "wis_last_season": 265.4423076923077,
+    "cov50": 0.28846153846153844,
+    "cov90": 0.9230769230769231,
+    "peak_week_forecast": 22,
+    "peak_week_observed": 17,
+    "observed_total": 16584.0,
+    "forecast_median_total": 7010.0874104043
+   }
+  },
+  "n_states": 26,
+  "H1_n_beats_climatology": 15,
+  "H1_sign_test_p": 0.2785985469818115,
+  "H1_geo_mean_rel_wis_vs_clim": 0.9092251537637253,
+  "H2_n_beats_last_season": 25,
+  "H2_geo_mean_rel_wis_vs_last": 0.5249094994838719,
+  "H3_cov90": 0.8394970414201184,
+  "H3_cov50": 0.4223372781065089,
+  "H5_n_peak_within_3wk": 12
+ },
+ "sensitivity_drop_last_4_weeks": {
+  "n_states": 26,
+  "H1_n_beats_climatology": 14,
+  "H1_sign_test_p": 0.42250949144363403,
+  "H1_geo_mean_rel_wis_vs_clim": 0.9050211644043727,
+  "H2_n_beats_last_season": 24,
+  "H2_geo_mean_rel_wis_vs_last": 0.5277837552329753,
+  "H3_cov90": 0.8351648351648352,
+  "H3_cov50": 0.41601255886970173,
+  "H5_n_peak_within_3wk": 13
+ },
+ "sensitivity_notified_casos": {
+  "n_states": 26,
+  "H1_n_beats_climatology": 14,
+  "H1_sign_test_p": 0.42250949144363403,
+  "H1_geo_mean_rel_wis_vs_clim": 1.0327567371321689,
+  "H2_n_beats_last_season": 19,
+  "H2_geo_mean_rel_wis_vs_last": 0.4957349393035301,
+  "H3_cov90": 0.5931952662721893,
+  "H3_cov50": 0.2677514792899408,
+  "H5_n_peak_within_3wk": 12
+ },
+ "H4_totals": {
+  "source": "https://raw.githubusercontent.com/Mosqlimate-project/2nd_IMDC_sprint_results/main/predictions/ensemble_median_2026_cum_cases.csv.gz",
+  "rows": [
+   {
+    "state": "PE",
+    "lower_90": 6114.135203282892,
+    "pred": 18690.127177864226,
+    "upper_90": 57541.41638266757,
+    "observed": 28701.0,
+    "inside": true
+   },
+   {
+    "state": "CE",
+    "lower_90": 3444.6015409761103,
+    "pred": 10711.140588172388,
+    "upper_90": 35804.477677925206,
+    "observed": 20110.0,
+    "inside": true
+   },
+   {
+    "state": "DF",
+    "lower_90": 4463.947496049973,
+    "pred": 21725.280657343596,
+    "upper_90": 103594.77437189827,
+    "observed": 6152.0,
+    "inside": true
+   },
+   {
+    "state": "RO",
+    "lower_90": 1140.5423730349064,
+    "pred": 3708.065936554712,
+    "upper_90": 13157.876349598788,
+    "observed": 2144.0,
+    "inside": true
+   },
+   {
+    "state": "PA",
+    "lower_90": 5328.694907555102,
+    "pred": 10384.02749234176,
+    "upper_90": 20640.464333077893,
+    "observed": 12796.0,
+    "inside": true
+   },
+   {
+    "state": "GO",
+    "lower_90": 39796.44965014891,
+    "pred": 105457.09374720624,
+    "upper_90": 269100.55154692964,
+    "observed": 139634.0,
+    "inside": true
+   },
+   {
+    "state": "PI",
+    "lower_90": 3085.0471418715106,
+    "pred": 7490.527181552441,
+    "upper_90": 17147.794707086345,
+    "observed": 20394.0,
+    "inside": false
+   },
+   {
+    "state": "RJ",
+    "lower_90": 1888.8598009039292,
+    "pred": 15068.09169570674,
+    "upper_90": 140794.29237419192,
+    "observed": 9538.0,
+    "inside": true
+   },
+   {
+    "state": "AL",
+    "lower_90": 3132.3154366425247,
+    "pred": 10278.127701772144,
+    "upper_90": 35161.126953823725,
+    "observed": 9395.0,
+    "inside": true
+   },
+   {
+    "state": "BA",
+    "lower_90": 21973.71962656577,
+    "pred": 47054.02284824958,
+    "upper_90": 98162.88998687854,
+    "observed": 30140.0,
+    "inside": true
+   },
+   {
+    "state": "PB",
+    "lower_90": 3960.1956617487904,
+    "pred": 10658.059320667926,
+    "upper_90": 28697.11983884152,
+    "observed": 9104.0,
+    "inside": true
+   },
+   {
+    "state": "PR",
+    "lower_90": 14334.17635221997,
+    "pred": 77683.5777369673,
+    "upper_90": 454440.7996071491,
+    "observed": 17163.0,
+    "inside": true
+   },
+   {
+    "state": "AP",
+    "lower_90": 294.9765231303083,
+    "pred": 1290.230623490105,
+    "upper_90": 5054.15362351856,
+    "observed": 733.0,
+    "inside": true
+   },
+   {
+    "state": "RS",
+    "lower_90": 25054.56988736836,
+    "pred": 75465.89025941574,
+    "upper_90": 229984.39868462464,
+    "observed": 8274.0,
+    "inside": false
+   },
+   {
+    "state": "MA",
+    "lower_90": 2095.348735420743,
+    "pred": 5311.85661310452,
+    "upper_90": 13011.222700030114,
+    "observed": 14822.0,
+    "inside": false
+   },
+   {
+    "state": "SC",
+    "lower_90": 18978.77169584003,
+    "pred": 55590.625129132975,
+    "upper_90": 173881.58604381589,
+    "observed": 5589.0,
+    "inside": false
+   },
+   {
+    "state": "SE",
+    "lower_90": 676.2987773526949,
+    "pred": 1754.7931804673874,
+    "upper_90": 4888.412454773038,
+    "observed": 1345.0,
+    "inside": true
+   },
+   {
+    "state": "AC",
+    "lower_90": 1971.9861637085553,
+    "pred": 6478.010180408695,
+    "upper_90": 22902.588577571536,
+    "observed": 2583.0,
+    "inside": true
+   },
+   {
+    "state": "SP",
+    "lower_90": 250440.6250155526,
+    "pred": 536778.4970005902,
+    "upper_90": 1168808.6911950298,
+    "observed": 96885.0,
+    "inside": false
+   },
+   {
+    "state": "TO",
+    "lower_90": 3268.6213412155585,
+    "pred": 7993.84548642948,
+    "upper_90": 18699.004043911522,
+    "observed": 16584.0,
+    "inside": true
+   },
+   {
+    "state": "AM",
+    "lower_90": 2863.507666972955,
+    "pred": 6350.242016590928,
+    "upper_90": 14678.470097927217,
+    "observed": 2310.0,
+    "inside": false
+   },
+   {
+    "state": "RN",
+    "lower_90": 4034.142331195386,
+    "pred": 12585.017448283004,
+    "upper_90": 44017.87031168507,
+    "observed": 9574.0,
+    "inside": true
+   },
+   {
+    "state": "MT",
+    "lower_90": 13196.358308375375,
+    "pred": 25514.985553803992,
+    "upper_90": 50727.630776417434,
+    "observed": 15306.0,
+    "inside": true
+   },
+   {
+    "state": "RR",
+    "lower_90": 152.24336061620758,
+    "pred": 425.1236726247772,
+    "upper_90": 1418.5146259528274,
+    "observed": 881.0,
+    "inside": true
+   },
+   {
+    "state": "MS",
+    "lower_90": 5846.64719772795,
+    "pred": 19574.3159075663,
+    "upper_90": 71285.81329637421,
+    "observed": 4545.0,
+    "inside": false
+   },
+   {
+    "state": "MG",
+    "lower_90": 79714.7904275491,
+    "pred": 274602.44920187164,
+    "upper_90": 910826.9133940509,
+    "observed": 79769.0,
+    "inside": true
+   }
+  ],
+  "n_states": 26,
+  "n_inside": 19,
+  "coverage": 0.7307692307692307
+ },
+ "H6_models": {
+  "108": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.7634688910130547,
+   "n_beats_clim": 9,
+   "validation_mean_norm_wis": 4.688616998449819
+  },
+  "133": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.6126722638429778,
+   "n_beats_clim": 9,
+   "validation_mean_norm_wis": 1.0834348901216768
+  },
+  "134": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 4.481281914685499,
+   "n_beats_clim": 1,
+   "validation_mean_norm_wis": 2.367310981252296
+  },
+  "135": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.0786487608238629,
+   "n_beats_clim": 11,
+   "validation_mean_norm_wis": 0.47506568981614905
+  },
+  "136": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.03098977444038,
+   "n_beats_clim": 13,
+   "validation_mean_norm_wis": 0.4939604520045275
+  },
+  "143": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 0.8742103637534258,
+   "n_beats_clim": 13,
+   "validation_mean_norm_wis": 0.6123429042126428
+  },
+  "144": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 0.8987097593010698,
+   "n_beats_clim": 17,
+   "validation_mean_norm_wis": 0.4523498322883373
+  },
+  "145": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.4643360823703264,
+   "n_beats_clim": 5,
+   "validation_mean_norm_wis": 0.5780921577546719
+  },
+  "150": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 0.6321085014319138,
+   "n_beats_clim": 21,
+   "validation_mean_norm_wis": 0.6550216175715451
+  },
+  "152": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 0.7228547609271782,
+   "n_beats_clim": 16,
+   "validation_mean_norm_wis": 0.9767301642224275
+  },
+  "154": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.1136010663856288,
+   "n_beats_clim": 10,
+   "validation_mean_norm_wis": 0.4987968653878103
+  },
+  "155": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.290174224126163,
+   "n_beats_clim": 8,
+   "validation_mean_norm_wis": 0.5779273535329875
+  },
+  "156": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 1.3512555875618553,
+   "n_beats_clim": 9,
+   "validation_mean_norm_wis": 0.5969904082995596
+  },
+  "157": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 0.8999285814209944,
+   "n_beats_clim": 17,
+   "validation_mean_norm_wis": 0.5865075329037889
+  },
+  "158": {
+   "n_states": 26,
+   "geo_rel_wis_vs_clim": 0.8630228671509136,
+   "n_beats_clim": 15,
+   "validation_mean_norm_wis": 0.43808703198055554
+  }
+ },
+ "H6": {
+  "n_models": 15,
+  "spearman_rho": 0.375,
+  "perm_p_one_sided": 0.08339583020848958
+ },
+ "outcome": "GRADED"
+}

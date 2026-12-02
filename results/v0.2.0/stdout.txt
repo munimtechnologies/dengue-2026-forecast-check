@@ -1,0 +1,23 @@
+===== run-01-python: python -m unittest -v test_dengue_grade
+
+===== run-02-python: python job.py --out-dir /out --workers 4
+[    0.4s] read https://raw.githubusercontent.com/Mosqlimate-project/2nd_IMDC_sprint_results/main/predictions/ensemble_median_2026.csv.gz 1431 rows; columns ['date', 'state', 'lower_95', 'lower_90', 'lower_80', 'lower_50', 'pred', 'upper_50', 'upper_80', 'upper_90', 'upper_95', 'model_id', 'mu', 'sigma']
+[    0.8s] read https://raw.githubusercontent.com/Mosqlimate-project/2nd_IMDC_sprint_results/main/predictions/forecasts_2nd_sprint_update.csv.gz 22684 rows; columns ['date', 'lower_95', 'lower_90', 'lower_80', 'lower_50', 'pred', 'upper_50', 'upper_80', 'upper_90', 'upper_95', 'model_id', 'state']
+[    1.0s] read https://raw.githubusercontent.com/Mosqlimate-project/2nd_IMDC_sprint_results/main/predictions/ensemble_median_2026_cum_cases.csv.gz 27 rows; columns ['state', 'model', 'lower_90', 'pred', 'upper_90', 'rho']
+[    1.1s] read https://raw.githubusercontent.com/Mosqlimate-project/2nd_IMDC_sprint_results/main/results/metrics_wis_norm.csv.gz 1203 rows; columns ['model', 'state', 'validation_test', 'WIS']
+[    1.1s] ensemble states 27 target weeks 53 ['2025-10-05'] ['2026-10-04']
+[    1.5s] municipalities 5571
+[   87.4s] cities fetched 500 failed 0
+[  171.1s] cities fetched 1000 failed 0
+[  255.1s] cities fetched 1500 failed 0
+[  348.8s] cities fetched 2000 failed 26
+[  432.3s] cities fetched 2500 failed 26
+[  516.5s] cities fetched 3000 failed 26
+[  600.3s] cities fetched 3500 failed 26
+[  688.3s] cities fetched 4000 failed 26
+[  776.9s] cities fetched 4500 failed 26
+[  867.1s] cities fetched 5000 failed 26
+[  953.3s] cities fetched 5500 failed 27
+[ 1011.4s] retry: recovered 26 still failed 1
+[ 1012.2s] controls C1 True C2 True 6859078.0 (notified 10545135) C3 True
+[ 1013.2s] OUTCOME GRADED {"H1": "BEATS_CLIMATOLOGY", "H2": "BEATS_LAST_SEASON", "H3": "CALIBRATED", "H5": "PEAK_TIMING_MISSED", "H4": "OVERCONFIDENT", "H6": "WEAK_POSITIVE"}
